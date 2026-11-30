@@ -5,7 +5,7 @@ them once (about 25 MB) and plays each one with every decoder (HW, HW+, SW), bot
 outputs (gpu, gpu-next), the debanding modes and Smart Enhance, then suggests the best settings.
 
 The clips are synthetic (FFmpeg `testsrc2` / `gradients` with noise); they contain no film or
-third-party footage. They are in the release **devtest-v1**:
+third-party footage. They are in the [`clips`](clips) folder (checksums in `clips/SHA256SUMS`):
 
 | File | Content |
 |---|---|
